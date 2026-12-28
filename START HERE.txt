@@ -1,0 +1,9 @@
+DICEWRIGHT 0.1
+
+1. Unzip the whole folder first. It will not run from inside the zip.
+2. Double-click Dicewright.exe.
+3. Windows may say "Windows protected your PC", because this program is new and has no paid signature.
+   Press "More info", then "Run anyway".
+
+Your games are saved in Documents\Dicewright\Games. Back up that folder now and then.
+Nothing is sent over the internet.
